@@ -3,7 +3,7 @@ Interactive Sales Performance Dashboard Built Using Power BI
 # 📊 Sales Performance Dashboard
 ## Dashboard Preview
 
-![Sales Dashboard](dashboard.jpeg)
+https://github.com/HajarHassan31/Sales-Performance-Dashboard-Power-BI/blob/main/Dashboard.jpeg
 
 ## Overview
 This Power BI dashboard analyzes sales performance using the Superstore dataset. It provides insights into sales, profit, customer behavior, regional performance, and the impact of discounts on profitability.
